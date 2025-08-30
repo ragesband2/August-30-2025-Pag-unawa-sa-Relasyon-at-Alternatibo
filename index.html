@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relasyon at Polygamy</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+            color: white;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 2.5rem;
+            text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+        }
+
+        .table-container {
+            overflow-x: auto;
+            margin-bottom: 40px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            overflow: hidden;
+        }
+
+        th, td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        th {
+            background: rgba(255, 255, 255, 0.2);
+            font-weight: bold;
+            position: sticky;
+            top: 0;
+        }
+
+        tr:hover {
+            background: rgba(255, 255, 255, 0.05);
+            cursor: pointer;
+        }
+
+        .image-cell img {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+            transition: all 2s ease;
+        }
+
+        .text-content {
+            opacity: 1;
+            transition: all 2s ease;
+        }
+
+        /* Animation classes */
+        .hue-shift {
+            filter: hue-rotate(180deg);
+        }
+
+        .glow-effect {
+            box-shadow: 0 0 20px currentColor;
+        }
+
+        .color-swap {
+            color: #ff0066 !important;
+            background-color: #ffff66 !important;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        .pulse {
+            animation: pulse 2s infinite;
+        }
+
+        .voice-indicator {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: rgba(255, 255, 255, 0.2);
+            padding: 10px 20px;
+            border-radius: 25px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Pag-unawa sa Relasyon at Alternatibo</h1>
+
+        <!-- Table 1: Emotional Journey -->
+        <div class="table-container">
+            <table id="emotionalTable">
+                <thead>
+                    <tr>
+                        <th colspan="2">Pag-unawa sa Emosyonal na Pagtatalak</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr data-row="pain">
+                        <td>Sakit mula sa Monogamy</td>
+                        <td class="image-cell"><img src="https://picsum.photos/seed/heartbreak/300/200.jpg" alt="Heartbroken"></td>
+                    </tr>
+                    <tr data-row="rejection">
+                        <td>Rejeksiyon ng Monogamy</td>
+                        <td class="image-cell"><img src="https://picsum.photos/seed/rejection/300/200.jpg" alt="Rejected"></td>
+                    </tr>
+                    <tr data-row="solution">
+                        <td>Polygamy bilang Solusyon</td>
+                        <td class="image-cell"><img src="https://picsum.photos/seed/polygamy/300/200.jpg" alt="Alternative"></td>
+                    </tr>
+                    <tr data-row="emotion">
+                        <td>Galit at Matematika</td>
+                        <td class="image-cell"><img src="https://picsum.photos/seed/emotion/300/200.jpg" alt="Angry Math"></td>
+                    </tr>
+                    <tr data-row="desire">
+                        <td>Kagustuhan ng Paghihiganti</td>
+                        <td class="image-cell"><img src="https://picsum.photos/seed/revenge/300/200.jpg" alt="Revenge"></td>
+                    </tr>
+                    <tr data-row="confusion">
+                        <td>Kalusugan ng Kaluluwa at Identidad</td>
+                        <td class="image-cell"><img src="https://picsum.photos/seed/confusion/300/200.jpg" alt="Confused"></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Table 2: Key Takeaways -->
+        <div class="table-container">
+            <table id="takeawayTable">
+                <thead>
+                    <tr>
+                        <th colspan="2">Mga Pangunahing Aral</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr data-row="pain2">
+                        <td>Sakit ng Puso</td>
+                        <td class="image-cell"><img src="https://picsum.photos/seed/healing/300/200.jpg" alt="Healing"></td>
+                    </tr>
+                    <tr data-row="polyvsheal">
+                        <td>Polygamy vs. Kagalingan</td>
+                        <td class="image-cell"><img src="https://picsum.photos/seed/balance/300/200.jpg" alt="Balance"></td>
+                    </tr>
+                    <tr data-row="selfworth">
+                        <td>Pagpapahalaga sa Sarili</td>
+                        <td class="image-cell"><img src="https://picsum.photos/seed/selflove/300/200.jpg" alt="Self Love"></td>
+                    </tr>
+                    <tr data-row="therapy">
+                        <td>Terapiya at Malusog na Hangganan</td>
+                        <td class="image-cell"><img src="https://picsum.photos/seed/therapy/300/200.jpg" alt="Therapy"></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="voice-indicator" id="voiceIndicator">Voice Synthesis Active</div>
+
+    <script>
+        // Text content for each row
+        const rowContents = {
+            pain: "Nagpahayag ka na nasaktan ka ng lubos sa 9 taong puso't damdamin mula sa mga unang pag-ibig at ikalawang pag-ibig na hindi nagtagumpay sa tradisyonal na monogamy.",
+            rejection: "Hindi mo na gustong manatiling monogamous dahil sa: Mabilis na pag-move on ng mga ex-partner mo, Sakit ng pagkawala ng tiwala, Pinahahalagahan mo ang sarili.",
+            solution: "Gusto mo ang polygamy bilang alternatibo: Magkaroon ng maraming kasintahan na tapat at tunay, Ituring mo ito bilang green flag.",
+            emotion: "Nagpahayag ka ng galit at pagkabigo: Ginamit mo ang matematika para ipakita ang kawalan ng oras (100 girlfriends / 24 hours = 14.4 mins bawat isa).",
+            desire: "Nais mo: Iwanan ang mga ex-partner na may third-party, Magkaroon ng libo-libong jowas, Ipakita sa mga ex na mas masaya ka sa polygamy.",
+            confusion: "Nababahala ka sa: Kung sino ka sa buhay ng mga ex, Pagkalito sa konsepto ng pamilya.",
+            
+            pain2: "Ang iyong galit at pagkabigo ay resulta ng mga nakaraang traumang relational. Ito ay normal, pero kailangan ng healing.",
+            polyvsheal: "Kahit gusto mo ang polygamy, ito ay hindi solusyon sa sakit ng puso. Kailangan mo pa ring mag-heal mula sa mga nakaraang pinsala.",
+            selfworth: "Mahalaga na i-value mo ang iyong sarili, pero huwag itong ihambing sa bilang ng kasintahan. Tunay na pag-ibig ay hindi nakabatay sa quantity kundi sa quality.",
+            therapy: "Konsidera: Terapiya para ma-process ang iyong trauma, Malusog na hangganan sa polygamy."
+        };
+
+        // Voice synthesis function
+        async function speakText(text) {
+            try {
+                if ('speechSynthesis' in window) {
+                    const utterance = new SpeechSynthesisUtterance(text);
+                    utterance.lang = 'tl-PH';
+                    utterance.rate = 0.8;
+                    utterance.pitch = 1.2;
+                    
+                    speechSynthesis.speak(utterance);
+                    
+                    // Show indicator while speaking
+                    document.getElementById('voiceIndicator').textContent = 'Speaking...';
+                    utterance.onend = () => {
+                        document.getElementById('voiceIndicator').textContent = 'Voice Synthesis Active';
+                    };
+                } else {
+                    console.log("Speech synthesis not supported");
+                }
+            } catch (error) {
+                console.error("Error with speech synthesis:", error);
+            }
+        }
+
+        // Add click event listeners to table rows
+        document.querySelectorAll('#emotionalTable tbody tr, #takeawayTable tbody tr').forEach(row => {
+            row.addEventListener('click', function() {
+                const rowId = this.getAttribute('data-row');
+                const content = rowContents[rowId];
+                
+                // Apply animations
+                this.classList.add('hue-shift', 'glow-effect', 'color-swap');
+                
+                // Change text content
+                const cells = this.cells;
+                if (cells.length > 1 && cells[1].classList.contains('image-cell')) {
+                    // Create overlay for text
+                    const overlay = document.createElement('div');
+                    overlay.className = 'text-overlay';
+                    overlay.style.position = 'absolute';
+                    overlay.style.top = '0';
+                    overlay.style.left = '0';
+                    overlay.style.width = '100%';
+                    overlay.style.height = '100%';
+                    overlay.style.display = 'flex';
+                    overlay.style.alignItems = 'center';
+                    overlay.style.justifyContent = 'center';
+                    overlay.style.backgroundColor = 'rgba(0,0,0,0.7)';
+                    overlay.innerHTML = `<div style="padding: 20px; text-align: center;">${content}</div>`;
+                    
+                    cells[1].appendChild(overlay);
+                    
+                    // Remove overlay after 2 seconds
+                    setTimeout(() => {
+                        if (overlay.parentNode) {
+                            overlay.remove();
+                        }
+                    }, 2000);
+                }
+                
+                // Speak the text
+                speakText(content);
+                
+                // Reset animations after 2 seconds
+                setTimeout(() => {
+                    this.classList.remove('hue-shift', 'glow-effect', 'color-swap');
+                }, 2000);
+            });
+        });
+
+        // Initialize voice indicator
+        document.getElementById('voiceIndicator').addEventListener('click', function() {
+            speakText("Tulad ng sinabi ko, huwag mo sanang iwanan ang iyong emosyonal na kalusugan dahil sa galit. Ang pag-move on ay proseso, at kailangan mo pa rin ng oras para gumaling.");
+        });
+    </script>
+</body>
+</html>
